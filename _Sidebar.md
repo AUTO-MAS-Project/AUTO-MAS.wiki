@@ -1,5 +1,0 @@
-## [项目介绍](https://github.com/DLmaster361/AUTO_MAA/wiki)
-## [使用方法](https://github.com/DLmaster361/AUTO_MAA/wiki/使用方法)
-## [开发文档](https://github.com/DLmaster361/AUTO_MAA/wiki/开发文档)
-## [关于](https://github.com/DLmaster361/AUTO_MAA/wiki/关于)
-## [历史更新日志](https://github.com/DLmaster361/AUTO_MAA/wiki/历史更新日志)
